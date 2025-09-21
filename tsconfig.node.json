@@ -1,0 +1,38 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "strictNullChecks": true,
+    "outDir": "./dist/out-tsc",
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+    "target": "ES2022",
+    "lib": [
+      "ES2023"
+    ],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "composite": true,
+    "declaration": true, // 添加此行以确保复合项目完整性
+    "noEmit": false,
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "emitDeclarationOnly": true, // 添加此行
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    // "noUncheckedSideEffectImports": true
+  },
+  "include": [
+    "vite.config.ts",
+    "node/**/*.ts",
+    "node/**/*.d.ts",
+    "node/**/*.tsx",
+    "server/**/*.ts"
+  ]
+}

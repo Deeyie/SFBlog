@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%VITE_WEB_ICON_URL%" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="%VITE_AUTHOR%" />
+    <meta name="keywords" content="%VITE_WEB_KEYWORDS%" />
+    <meta name="description" content="%VITE_WEB_DESCRIPTION%" />
+    <title>%VITE_WEB_NAME%</title>
+    <style>
+      #mobile-tip {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #ffc107;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        z-index: 9998;
+      }
+    </style>
+  </head>
+  <body style="min-width: 100%">
+    <noscript>
+      <div
+        style="
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          background-color: #ff4444;
+          color: white;
+          text-align: center;
+          padding: 20px;
+          z-index: 9999;
+        ">
+        您的浏览器已禁用 JavaScript。请启用 JavaScript 以正常使用本网站。
+      </div>
+    </noscript>
+    <!-- 移动端提示框 -->
+    <div id="mobile-tip">
+      本站暂未专门适配移动端，建议您使用 PC 端访问本网站，以获得更好的浏览体验。
+    </div>
+    <div id="app"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+    <script src="/ali_iconfont/iconfont.js"></script>
+    <script>
+      // 检测是否为移动端设备
+      function isMobileDevice() {
+        return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
+          navigator.userAgent
+        )
+      }
+
+      // 如果是移动端设备，显示提示框
+      if (isMobileDevice()) {
+        document.getElementById('mobile-tip').style.display = 'block'
+        let id = setInterval(() => {
+          clearInterval(id)
+          document.getElementById('mobile-tip').style.display = 'none'
+        }, 5000)
+      }
+    </script>
+  </body>
+</html>

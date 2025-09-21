@@ -1,0 +1,260 @@
+:root {
+  /* 文本颜色 */
+  --text-color: #ffffff;
+  --text-main-color: #18191c;
+  --text-sub-color: #9499a0;
+  --text-highlight-color: #0095da;
+  --text-user-color: #fb7299;
+  --text-hover-color: #008ac5;
+  --text-active-color: #00aeec;
+  --text-sub-black-color: #18191c;
+  /* 背景色 */
+  --bg-main-color: #fff;
+  --bg-sub-color: #f6f7f8;
+  --bg-reading-color: #f6f7f8;
+  --bg-black-color: #1a1a1a;
+  --bg-white2-color: #ecf5ff;
+  --bg-lightBlack-color: #2e2e2e;
+  --bg-green-color: #d3e9e8;
+  --bg-gray-color: #808080;
+  --bg-btn-color: #00aeec;
+  --bg-active-color: #00aeec;
+  --bg-hover-color: #008ac5;
+  --bg-white-transparent-half: rgba(255, 255, 255, 0.5);
+  --bg-white-transparent-quarter: rgba(255, 255, 255, 0.25);
+  --bg-white-transparent-eighth: rgba(255, 255, 255, 0.125);
+  --bg-black-transparent-half: rgba(0, 0, 0, 0.5);
+  --bg-black-transparent-quarter: rgba(0, 0, 0, 0.25);
+  --bg-black-transparent-eighth: rgba(0, 0, 0, 0.125);
+  --bg-blue-transparent-color: rgba(0, 138, 197, 0.9);
+
+  /* 字体大小 */
+  --text-size-main: 15px;
+  --text-size-main-plus: 16px;
+  --text-size-sub: 13px;
+  --text-size-mid: 14px;
+  --text-size-title: 16px;
+  --text-size-author: 18px;
+  --text-size-nav: 18px;
+  --text-size-title-more: 20px;
+
+  /* 字体粗度 */
+  --text-weight-main: 400;
+  --text-weight-sub: 300;
+  --text-weight-title: 600;
+  --text-weight-author: 600;
+  --text-weight-nav: 600;
+  --text-weight-bold: 700;
+  --text-weight-black: 900;
+  /* 边框 */
+  --border-color: #939090;
+  --border-color-sub: #18191c;
+  --border-color-light: #f0f0f0;
+  --border-radius: 10px;
+  --border-radius-more: 30px;
+  --border-radius-nav: 20px;
+  --border-radius-circle: 50%;
+}
+.imgViewer-dialog-header {
+  padding-bottom: 0 !important;
+}
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--text-main-color);
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-main-color);
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+button {
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+  color: var(--text-main-color);
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  video {
+    width: 90%;
+    height: 90%;
+  }
+}
+
+/* -------------公共样式--------------------- */
+
+.content {
+  width: 100%;
+  height: fit-content;
+  margin-top: 80px;
+}
+/* -------------公共样式end--------------------- */
+
+/* -----------------滚动条整体-----------------------*/
+body::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+  border-radius: 10px;
+  background-color: transparent;
+}
+body.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+body::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: transparent;
+  background-color: #425aef;
+  background-image: -webkit-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.2) 25%,
+    transparent 25%,
+    transparent 50%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.2) 75%,
+    transparent 75%,
+    transparent
+  );
+  cursor: pointer;
+}
+
+body::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+  background: #ffffff;
+  border-radius: 10px;
+}
+/* -----------------滚动条整体end-----------------------*/
+
+#loadingGif {
+  width: 100vw;
+  height: 100vh;
+  text-align: center;
+  line-height: 100vh;
+}
+
+/* 页面选择颜色 */
+::selection {
+  background-color: #e2e2e2;
+  color: #0095da;
+}
+
+/* 评论列表表情 */
+.bqImg {
+  width: 40px;
+  height: 40px;
+  margin-bottom: -10px;
+}
+
+/* 表情输出位置 */
+.pollup {
+  top: 35px !important;
+  left: 0;
+}
+
+/*加载中icon样式*/
+.demo-spin-icon-load {
+  animation: ani-demo-spin 1s linear infinite;
+}
+
+/* 询问框中的问号图标 */
+.ivu-icon-ios-help-circle {
+  opacity: 0;
+}
+
+@keyframes ani-demo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(180deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 分页样式 */
+.ivu-page li {
+  min-width: 40px;
+  height: 40px;
+  line-height: 40px;
+}
+
+.ivu-page a {
+  font-size: 18px;
+}
+
+/* 阿里矢量图 */
+.svg-icon {
+  width: 30px;
+  height: 30px;
+  vertical-align: -0.3em;
+  fill: currentColor;
+}
+
+.color_white {
+  color: #fff !important;
+}
+
+/* ------加载动画,用于图片加载时------- */
+
+.imgLoading {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #3cefff;
+  overflow: hidden;
+  animation: imgSpin 3s ease infinite;
+}
+
+.imgLoading::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  width: 20px;
+  height: 20px;
+  background-color: hsla(185, 100%, 62%, 0.75);
+  transform-origin: center bottom;
+  transform: scaleY(1);
+  animation: imgFill 3s linear infinite;
+}
+
+@keyframes imgSpin {
+  50%,
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes imgFill {
+  25%,
+  50% {
+    transform: scaleY(0);
+  }
+
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+/* ------加载时动画,用于图片------- */

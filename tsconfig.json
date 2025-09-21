@@ -1,0 +1,44 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": {
+    "resolveJsonModule": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "baseUrl": "./",
+    "paths": {
+      "@element-plus/icons-vue": [
+        "node_modules/@element-plus/icons-vue"
+      ],
+      "@/*": [
+        "./src/*"
+      ]
+    },
+    "target": "ES2015",
+    "experimentalDecorators": true,
+    "types": [
+      "vite/client",
+      "element-plus/global"
+    ],
+    "allowSyntheticDefaultImports": true,
+    "plugins": [
+      {
+        "name": "typescript-plugin-vue"
+      }
+    ]
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.d.ts",
+    "src/**/*.tsx",
+    "src/**/*.vue",
+    "src/**/*.json"
+  ]
+}

@@ -1,0 +1,41 @@
+/* 星空背景效果 */
+.star-dialog {
+  height: fit-content;
+  width: 400px !important;
+  background: radial-gradient(
+    200% 100% at bottom center,
+    #2c2b64,
+    #4a3783
+  ) !important;
+  border-radius: 20px !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+.star-dialog .el-dialog__header {
+  display: none !important; /* 隐藏 header */
+}
+
+.star-dialog .el-dialog__body {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  background: none !important;
+  padding: 20px !important;
+  text-align: center !important;
+}
+
+.star-dialog .el-dialog__footer {
+  display: none !important; /* 隐藏 footer */
+}
+
+.star-dialog .el-button {
+  background: #2a4385 !important;
+  border-color: #2a4385 !important;
+  color: #ffffff !important;
+}
+
+.star-dialog .el-button:hover {
+  background: #425aef !important;
+  border-color: #425aef !important;
+}
