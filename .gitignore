@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# 特定文件
+/src/views/about/About.vue
+/src/router/modules/about.ts
+/src/router/modules/demo.ts
+/src/views/demo/
+/src/views/discovery/children/LessonPush.vue
+.env

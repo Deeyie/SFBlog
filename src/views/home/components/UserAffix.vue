@@ -8,7 +8,7 @@
 
     <div class="user_details">
       <div class="user_details_left">
-        <span>{{ userInfo ? userInfo.username : 'Deeyie' }}</span>
+        <span>{{ userInfo ? userInfo.username : 'Dee' }}</span>
         <span>{{
           userInfo ? userInfo.biography : '记录生活，分享经历。'
         }}</span>
@@ -25,8 +25,7 @@
 import { useRouter } from 'vue-router'
 import { ref, onMounted } from 'vue'
 import { User } from '@/types'
-import usersService from '@/api/users'
-import { ElMessage } from 'element-plus'
+
 const userInfo = ref<User>()
 
 const router = useRouter()

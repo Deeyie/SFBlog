@@ -208,12 +208,14 @@
     </el-col>
 
     <el-col :span="2">
-      <div class="login-button" v-if="!auth.loginState">
+      <div class="login-button" v-if="!auth.loginState && app.showAvatar">
         <div @click="openLoginDialog"><span>登 录</span></div>
       </div>
 
       <!-- 用户信息 -->
-      <div class="user-info" v-if="auth.loginState && auth.user">
+      <div
+        class="user-info"
+        v-if="auth.loginState && app.showAvatar && auth.user">
         <el-dropdown @command="userClick" trigger="click">
           <div class="avatar-preview-wrap">
             <div class="avatar-bg-anim"></div>

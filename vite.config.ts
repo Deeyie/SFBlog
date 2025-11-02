@@ -97,8 +97,8 @@ export default defineConfig(({ mode }) => {
     config.server = {
       proxy: {
         '/api': {
-          // target: 'https://api.starfinding.online',
-          target: 'http://localhost:8080',
+          target: 'https://test.starfinding.top',
+          // target: 'http://localhost:41400',
           changeOrigin: true,
           rewrite: (path) => path.replace(/^\/api/, ''),
         },

@@ -12,6 +12,7 @@ export const useAppStore = defineStore("app", () => {
     const navBgTextColor = ref("var(--text-main-color)"); // 导航栏文字颜色
     const showMobileNav = ref(false); // 移动端导航栏
     const showLoginForm = ref(false); // 显示登录表单
+    const showAvatar = ref(true); // 显示头像
     const showBackground = ref(true);
     const backgroundOpacity = ref(1);
     return {
@@ -27,6 +28,7 @@ export const useAppStore = defineStore("app", () => {
         showLoginForm,
         showBackground,
         backgroundOpacity,
+        showAvatar
     };
 }, {
     persist: false

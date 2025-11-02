@@ -1,10 +1,16 @@
 # StarFinding 微坛
 
+![LOGO](./public/logo.png 'LOGO')
+
 ## 项目简介
 
 StarFinding 微坛是一个基于 Vue 3 和 Element Plus 开发的现代化内容分享平台，旨在提供一个简洁优雅的个人博客与内容交流社区。通过这个平台，用户可以分享技术文章、生活随笔、相册和视频等多种形式的内容。
 
-![项目logo](./public/logo.png)
+## 关联系统
+
+- [StarFinding-管理后台](https://gitee.com/deeyie/starfinding-admin)
+- [StarFinding-后端服务](https://gitee.com/deeyie/starpath)
+- [StarFinding-微信小程序/移动端](https://gitee.com/deeyie/starfinding-mobile)
 
 ## 功能特性
 
@@ -26,13 +32,11 @@ StarFinding 微坛是一个基于 Vue 3 和 Element Plus 开发的现代化内�
 - 评论与回复功能
 - 点赞互动
 - 反馈机制
+- 实时互动 （待上线）
 
-### 🎨 用户体验
+### ❤ 更多功能
 
-- 响应式设计（主要针对 PC 端优化）
-- 优雅的 UI 设计与动画效果
-- 星空背景主题
-- 回到顶部、无限滚动等便捷功能
+- 持续更新中......
 
 ### 🛠️ 技术特性
 
@@ -170,6 +174,10 @@ VITE_PLATFORM=user                      # 系统平台
 - Edge >= 90
 
 > 注：本项目主要针对 PC 端优化，移动端体验可能不佳
+
+## 特别注意
+
+部分代码并未上传，若出现保存情况，请删除关联的对应代码。
 
 ## 开源协议
 

@@ -30,9 +30,11 @@ import { onMounted, onBeforeUnmount } from 'vue'
 // import Home from './components/Home.vue'
 import Typed from 'typed.js'
 import { useRouter } from 'vue-router'
+import { useAppStore } from '@/stores/app'
 
 const WEB_NAME = import.meta.env.VITE_WEB_NAME
 const router = useRouter()
+const appStore = useAppStore()
 
 //下拉引导
 // const goDown = () => {
@@ -60,12 +62,14 @@ const handleAnyInput = () => {
 }
 
 onMounted(() => {
+  appStore.showAvatar = false
   initTyped()
   // 监听键盘按下事件
   window.addEventListener('keydown', handleAnyInput)
 })
 
 onBeforeUnmount(() => {
+  appStore.showAvatar = true
   if (typedInstance) {
     typedInstance.destroy()
   }

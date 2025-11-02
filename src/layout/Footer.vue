@@ -50,9 +50,26 @@
         <span class="highlight">{{ BLOG_NAME }}</span>
       </div>
       <div class="divider"></div>
-      <div class="icp-info" @click="redirectToExternalLink">
-        <span>{{ ICP1 ? ICP1 : AUTHOR }}</span>
-        <span class="highlight">{{ ICP2 ? ICP2 : WEB_NAME }}</span>
+      <div class="beian">
+        <img src="/image/备案图标.png" alt="公网安备案" class="beian-img" />
+        <span
+          @click="
+            redirectToExternalLink(
+              'https://beian.mps.gov.cn/#/query/webSearch?code=44070502000670'
+            )
+          "
+          >{{ ANI ?? WEB_NAME }}</span
+        >
+      </div>
+      <div class="beian">
+        <span
+          @click="
+            redirectToExternalLink(
+              'https://beian.miit.gov.cn/#/Integrated/index'
+            )
+          "
+          >{{ ICP ?? AUTHOR }}</span
+        >
       </div>
     </div>
   </footer>
@@ -66,8 +83,8 @@ import SvgIcon from '@/components/SvgIcon.vue'
 const BLOG_NAME = import.meta.env.VITE_BLOG_NAME
 const WEB_NAME = import.meta.env.VITE_WEB_NAME
 const AUTHOR = import.meta.env.VITE_AUTHOR
-const ICP1 = import.meta.env.VITE_ICP1
-const ICP2 = import.meta.env.VITE_ICP2
+const ICP = import.meta.env.VITE_WEB_ICP
+const ANI = import.meta.env.VITE_WEB_ANI
 const RUNNING_DATE = import.meta.env.VITE_WEB_RUNNING_DATE
 
 const route = useRoute()
@@ -105,8 +122,8 @@ onBeforeUnmount(() => {
   window.clearInterval(timer.value)
 })
 
-function redirectToExternalLink() {
-  window.open('https://beian.miit.gov.cn/#/Integrated/index', '_blank')
+function redirectToExternalLink(url: string) {
+  window.open(url, '_blank', 'noreferrer')
 }
 
 watch(
@@ -258,11 +275,16 @@ onMounted(() => {
 }
 
 .copyright-text,
-.icp-info {
+.beian {
   font-size: 0.75rem;
   color: #6b7280;
   display: flex;
   gap: 4px;
+
+  .beian-img {
+    height: 16px;
+    width: auto;
+  }
 }
 
 .divider {
@@ -271,12 +293,12 @@ onMounted(() => {
   background-color: #d1d5db;
 }
 
-.icp-info {
+.beian {
   cursor: pointer;
   transition: color 0.3s;
 }
 
-.icp-info:hover {
+.beian:hover {
   color: #6366f1;
 }
 
